@@ -3,7 +3,7 @@
 # PanoWorld: Geometry-Consistent Panoramic Video World Modeling
 
 [![arXiv](https://img.shields.io/badge/arXiv-2605.15391-b31b1b.svg)](https://arxiv.org/abs/2605.15391)
-[![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)](https://zzzura-secure.duckdns.org/pano)
+[![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)](https://drow999.github.io/PanoWorld/)
 [![Release](https://img.shields.io/badge/Release-Google_Drive-4285F4.svg)](https://drive.google.com/drive/folders/1Db7O2enPfuugamwd9mdE0IR6facOwVG0)
 [![License](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
 
@@ -21,7 +21,7 @@ PanoWorld is a **panoramic (360° equirectangular) video world model** that take
 
 <div align="center">
 
-🎬 **A live demo and qualitative gallery is on the [project page](https://zzzura-secure.duckdns.org/pano).**
+🎬 **A live demo and qualitative gallery is on the [project page](https://drow999.github.io/PanoWorld/).**
 
 </div>
 
@@ -41,7 +41,7 @@ PanoWorld is a **panoramic (360° equirectangular) video world model** that take
 
 | Asset                                      | Status                                                                                              |
 | ------------------------------------------ | --------------------------------------------------------------------------------------------------- |
-| 🌐 Project page                            | [zzzura-secure.duckdns.org/pano](https://zzzura-secure.duckdns.org/pano) — live                     |
+| 🌐 Project page                            | [drow999.github.io/PanoWorld](https://drow999.github.io/PanoWorld/) — live                          |
 | 📄 arXiv preprint                          | [arXiv:2605.15391](https://arxiv.org/abs/2605.15391) — live                                         |
 | 🛠️ Inference code                          | this repo — live                                                                                    |
 | 🤖 Pre-trained checkpoint                  | [Google Drive](https://drive.google.com/drive/folders/1Db7O2enPfuugamwd9mdE0IR6facOwVG0) — live ([Model Zoo](docs/MODEL_ZOO.md))    |
